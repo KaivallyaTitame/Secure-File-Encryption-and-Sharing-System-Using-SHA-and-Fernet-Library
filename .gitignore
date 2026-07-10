@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.key
+storage/
+*.enc
+.pytest_cache/
+.idea/
+.vscode/
